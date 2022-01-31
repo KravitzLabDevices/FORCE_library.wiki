@@ -1,14 +1,14 @@
 ## Defined Pins
-TFT_RST -1    // TFT display shield
-TFT_CS 5     // TFT display shield
-TFT_DC 6     // TFT display shield
-DOUT 12    // Load cells
-CLK 13    // Load cells
-DOUT2 11    // Load cells
-CLK2 9     // Load cells
-LICKOMETER 18    // Lick-o-meter
-BEEPER 19    // Beeper
-SOLENOID 4     // Solenoid
+TFT_RST -1,TFT display shield
+TFT_CS 5, TFT display shield
+TFT_DC 6, TFT display shield
+DOUT 12, Load cells
+CLK 13, Load cells
+DOUT2 11, Load cells
+CLK2 9, Load cells
+LICKOMETER 18, Lick-o-meter
+BEEPER 19, Beeper
+SOLENOID 4, Solenoid
 
 # Functions
 All functions can be called in the arduino script with the line:
