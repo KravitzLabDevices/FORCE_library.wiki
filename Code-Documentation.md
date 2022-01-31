@@ -10,7 +10,7 @@
 * BEEPER 19, Beeper
 * SOLENOID 4, Solenoid
 
-# Functions
+## Functions
 All functions can be called in the arduino script with the line:
 force._name()_;
 
@@ -70,7 +70,7 @@ not in FORCE library but required; useful in understanding cpp
 * * Scale: value is used to convert the raw data to "human readable" data (measure units)
 * tare(times): set the OFFSET value for tare weight
 
-# Variables 
+## Variables 
 All variables can be modified in the arduino script with the line: 
 	force._name_ =  appropriate value;
 
