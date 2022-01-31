@@ -1,4 +1,5 @@
-## Hardware overview
+### Hardware overview
+diagram + labeling 
 
 ### Initial Setup
 Setting the time and date 
