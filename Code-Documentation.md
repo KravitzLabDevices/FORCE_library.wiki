@@ -113,21 +113,21 @@ pressLength: unsigned long, initialized 0; How long a successful press is held; 
 Dispense_delay: int, initialized to 4 s; Delay between successful press and liquid dispense; Can be changed during start up menu
 
 # Trial functions
-To successfully get a reward, the rodent must press with enough force, time, and
-FRC: int, initialized to 1; This is the unique # of the device; Can be changed during start up menu
-PR: Boolean initialized to false; If 0 then a fixed ratio, if 1 then a progressive ratio; Can be changed during start up menu
-timeout_length: int initialized to 10 s; Time in s after a successful dispense that another cannot be triggered, forces rodent to wait; It will reset if pressed; Can be changed during start up menu
-lick: Boolean initialized to false; set to true if mouse lick is detected
-start_timer: int initialized to 0; periodically set to millis() and used to evaluate timing of behaviors of the device 
-trial: int initialized to 1; Increases by one when liquid successfully dispensed; Can be changed during start up menu
-presses: int initialized to 0; The number of successful presses the rodent has achieved;
-req: int initialized to 2 g; The force requirement that the mouse must reach on the lever; Can be changed during start up menu
-pressStart: unsigned long initialized to 0;
-ratio: int initialized to 1; all PR sessions will have the FR ratio of 1; Can be changed during start up menu 
-hold_time: int initialized to 350 ms; Can be changed during start up menu
-trials_per_block: int initialized to 10; Can be changed during start up menu
-max_force: int initialized to 20 g; If the program calls for an increasing force req this is the max it will reach without resetting; Can be changed during start up menu
-start_time: unsigned long initialized to 0; periodically set to millis() to calculate how long the startup menu should be displayed before starting the session (set to 1- seconds) 
+* * To successfully get a reward, the rodent must press with enough force, time, and
+* * FRC: int, initialized to 1; This is the unique # of the device; Can be changed during start up menu
+* * PR: Boolean initialized to false; If 0 then a fixed ratio, if 1 then a progressive ratio; Can be changed during start up menu
+* * timeout_length: int initialized to 10 s; Time in s after a successful dispense that another cannot be triggered, forces rodent to wait; It will reset if pressed; Can be changed during start up menu
+* * lick: Boolean initialized to false; set to true if mouse lick is detected
+* * start_timer: int initialized to 0; periodically set to millis() and used to evaluate timing of behaviors of the device 
+* * trial: int initialized to 1; Increases by one when liquid successfully dispensed; Can be changed during start up menu
+* * presses: int initialized to 0; The number of successful presses the rodent has achieved;
+* * req: int initialized to 2 g; The force requirement that the mouse must reach on the lever; Can be changed during start up menu
+* * pressStart: unsigned long initialized to 0;
+* * ratio: int initialized to 1; all PR sessions will have the FR ratio of 1; Can be changed during start up menu 
+* * hold_time: int initialized to 350 ms; Can be changed during start up menu
+* * trials_per_block: int initialized to 10; Can be changed during start up menu
+* * max_force: int initialized to 20 g; If the program calls for an increasing force req this is the max it will reach without resetting; Can be changed during start up menu
+* * start_time: unsigned long initialized to 0; periodically set to millis() to calculate how long the startup menu should be displayed before starting the session (set to 1- seconds) 
 
 # Start up menu
 start_up: Boolean initialized to true; set to false after 10 seconds so menu disappears and the sesion begins
