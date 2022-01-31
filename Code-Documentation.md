@@ -64,8 +64,7 @@ All variables can be modified in the arduino script with the line:
 
 ## TFT display wing
 * Adafruit_miniTFTWing ss: Object to control the lcd display (the screen); stores state and functions for interacting with mini tft wing variant of seesaw helper IC**
-* Adafruit_ST7735 tft = Adafruit_ST7735(TFT_CS, TFT_DC, TFT_RST); Instantiate Adafruit ST7735 driver with selectable hardware SPI; cs = chip select pin number, dc = data command pin, rst - reset pin**
-*     
+* Adafruit_ST7735 tft = Adafruit_ST7735(TFT_CS, TFT_DC, TFT_RST); Instantiate Adafruit ST7735 driver with selectable hardware SPI; cs = chip select pin number, dc = data command pin, rst - reset pin
 * divideLine: int initialized to 57; for scaling the screen appropriately 
 * x_speed: int initialized to 1;
 * x: int initialized to 0; For constructing proper graph display; increases by one while graphing to more position then reset to 0 
