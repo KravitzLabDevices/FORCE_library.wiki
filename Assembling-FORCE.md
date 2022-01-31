@@ -9,5 +9,5 @@
 1. Download FORCE sketch and flash FFED3
 1. Print 3d Parts
 1. Mount electrics 
-ect
+ect ... 
 
