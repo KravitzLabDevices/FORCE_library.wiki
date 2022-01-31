@@ -28,7 +28,7 @@ force.name();
 * getFilename(char *filename): This function creates a unique filename for each file that starts with "FRC", then the date in MMDDYY, then an incrementing number for each new  file created on the same date
 * logdata(): calls WriteToSD(); 
 
-##Solenoid + Task functions
+## Solenoid + Task functions
 * Dispense(): Opens the solenoid for dispense_amount. 
 
 ## Sound Functions
