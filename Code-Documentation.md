@@ -1,6 +1,6 @@
 # Functions
 All functions can be called in the arduino script with the line:
-force.name();
+force._name()_;
 
 
 ### Basic functions
@@ -60,7 +60,7 @@ read_average(times): returns a long that is the average reading of the force cel
 
 # Variables 
 All variables can be modified in the arduino script with the line: 
-	force.name =  appropriate value;
+	force._name_ =  appropriate value;
 
 ### TFT display wing
 * Adafruit_miniTFTWing ss: Object to control the lcd display (the screen); stores state and functions for interacting with mini tft wing variant of seesaw helper IC**
