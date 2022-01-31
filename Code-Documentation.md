@@ -67,7 +67,7 @@ not in FORCE library but required; useful in understanding cpp
 * get_value(times): returns a double that is the current value of force on the cell without the tare weight; (read_average - OFFSET) 
 * * OFFSET: the value that's subtracted from the actual reading (tare weight)
 * get_units(time): returns a double that is get_value() divided by SCALE, that is the raw value divided by a value obtained via calibration; in our case SCALE is calibration 
-* Scale: value is used to convert the raw data to "human readable" data (measure units)
+* * Scale: value is used to convert the raw data to "human readable" data (measure units)
 * tare(times): set the OFFSET value for tare weight
 
 # Variables 
