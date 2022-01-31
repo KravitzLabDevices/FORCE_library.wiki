@@ -1,4 +1,3 @@
-##Documentation
 # Functions
 All functions can be called in the arduino script with the line:
 force.name();
@@ -125,7 +124,7 @@ Load Cell 2
 * ratio: int initialized to 1; all PR sessions will have the FR ratio of 1; Can be changed during start up menu 
 * hold_time: int initialized to 350 ms; Can be changed during start up menu
 * trials_per_block: int initialized to 10; Can be changed during start up menu
-* max_force: int initialized to 20 g; If the program calls for an increasing force req this is the max it will reach without resetting; Can be changed during start up menu
+* max_force: int initialized to 20 g; If the program calls for an increasing force req this is the max it will reach without resetting; Can be changed during start up menu 
 * start_time: unsigned long initialized to 0; periodically set to millis() to calculate how long the startup menu should be displayed before starting the session (set to 1- seconds) 
 
 ## Start up menu
