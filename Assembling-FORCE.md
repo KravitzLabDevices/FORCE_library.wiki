@@ -26,7 +26,7 @@ Required Libraries
 1. Order the PCB
 FORCE uses a custom printed circuit board (PCB) to minimize wiring and increase reliability of the electronics. The BRD file (what you use to order the PCB) is in the files area. 
 
-1. Populate the PCV
+2. Populate the PCV
 Start by soldering on all seven headers. These include:
 * two short female headers for the Adalogger (one 12 pin, one 16 pin)
 * one short female headers for each Load Cell Amplifier (5 pin) 
@@ -36,41 +36,39 @@ Start by soldering on all seven headers. These include:
 * An optional switch can be added at sw1
 IMPORTANT! Solder all of these onto the BACK of the PCB, the side that says FORCE in white lettering and has no individual pin labels.
 Next, solder the desired number of BNC headers. 
-
 *image*
 
-2. Solder headers onto Adafruit breakout boards
+3. Solder headers onto Adafruit breakout boards
 Solder male headers onto 3 Adafruit breakout boards: each Load Cell Amplifer and the Seesaw feather screen. Solder male stacking headers unto the Feather m4 Express and the Adalogger. Put the coin cell battery into the Adalogger breakout at this point. In the final device, the break out boards will be stack: PCB -> Adalogger -> Feather m4 -> Seesaw screen. 
 *image*
 
-3. Solder the load cells to the Load Cell Amp breakout boards. 
+4. Solder the load cells to the Load Cell Amp breakout boards. 
 Each wire of the load cell should be soldered into the appropriate connection in the Load Cell Amp, indicated by color. This can be done by stripping a 1.4'' of wire and placing it through the whole, similar to a normal pin header. It is recommended to place a glob of hot glue on the board over the top of the soldered wires, once it is confirmed the connections are working. This helps prevent the fragile wires from breaking and falling out of the Load Cell Amp. 
-
 *image* 
 
-4. Assemble the sipper apparatus. 
+5. Assemble the sipper apparatus. 
 The sipper apparatus consists of a solenoid, two sections of tubbing, a small metal pipe, a syringe, and a syringe connector. 
 First, cut a 4'' section of the thin metal pipe, from which the mouse will lick. Cut the rubber tubing into one 1' section to connect the sipper tube to the solenoid. Cut another 4'' section of the rubber tubing to connect the solenoid to the syringe. The solenoid consists of two parts, a thinner and taller cylinder with 2 male headers for wire connections (A) and short cylinder with a hole in the middle (B). The rubber section of cylinder A must be placed in the hole in cylinder B. Take care to align the small hole in A with the holes in B. It is a tight fit, and can be aided by wetting the rubber section slightly and bracing against a desk. A small click can be felt when the pieces are properly put together. Finally, Put the components together as shown below.  
 *image*
 
-5. Assemble the electronics. 
+6. Assemble the electronics. 
 
 
-6. Download FORCE sketch and flash FFED3
+7. Download FORCE sketch and flash FFED3
 Before assembling the device into the 3D housing, you should confirm that it works. Extract the latest FORCE Arduino Sketch (in the files area) and the sketch "??" to where ever you like to keep Arduino sketches (for me it's: /Documents/Arduino).
 
 Open the FED3_SetClock_063019.ino sketch in the Arduino IDE and flash this code to the M0.  You should see a message on the screen that the RTC was set correctly.
 
-7. Print 3d Parts
+8. Print 3d Parts
 The 3d part stl files are available in the files area. 
 
-8. Mount PCB Board 
+9. Mount PCB Board 
 Screw the PCB board unto the upstem of the 3d housing using the hole in near the center of the board and appropriate m2 (?) screws.
 
-9. Secure the sipper apparatus
+10. Secure the sipper apparatus
 Slide the syringe and solenoid into the respective holders on the 3d print.
 
-10. Secure the load cells 
+11. Secure the load cells 
 The load cells should be screwed in place with the appropriate m3 (?) screws. They should be screwed snug.  
 
 11. Glue in the front magnet 
