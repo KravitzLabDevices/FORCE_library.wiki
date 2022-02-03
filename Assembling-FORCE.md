@@ -1,4 +1,4 @@
-## Build Instructions 
+## Software Instructions 
 
 1. Download Arduino IDE 
 First, install the FORCE library from the Arduino IDE. This is done by searching for the FORCE library in the Arduino library manager and installing the latest version. Install Force only, the dependency libraries will be installed later on. The library manager is opened using Tools > Manage Libraries. 
@@ -22,6 +22,7 @@ Required Libraries
  * - Adafruit GFX Library (v1.10.7) by Adafruit
  * - Adafruit Adafruit_SPIFlash (v3.4.1) by Adafruit
 
+## Assembly Instructions
 1. Order the PCB
 1. Populate the PCV
 1. Solder headers onto Adafruit breakout boards
