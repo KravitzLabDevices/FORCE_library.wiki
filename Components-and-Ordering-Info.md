@@ -1,3 +1,3 @@
-##Hardware
+## Electronics and Boards
 
-##Electronics and Boards
+## Hardware
