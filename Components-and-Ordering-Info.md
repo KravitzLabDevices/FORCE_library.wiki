@@ -25,7 +25,8 @@ https://www.adafruit.com/product/353
 * CR1220 12mm Diameter - 3V Lithium Coin Cell Battery - CR1220
 https://www.adafruit.com/product/380
 
-* small screw 
+* small mounting screw 
+* HX711 screws
 * front magnet
 
   
