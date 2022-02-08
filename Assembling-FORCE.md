@@ -1,7 +1,7 @@
 ## Software Instructions 
 
 1. Download Arduino IDE 
-First, install the FORCE library from the Arduino IDE. This is done by searching for the FORCE library in the Arduino library manager and installing the latest version. Install Force only, the dependency libraries will be installed later on. The library manager is opened using Tools > Manage Libraries. 
+First, install the FORCE library from the Arduino IDE. This is done by searching for the FORCE library in the Arduino library manager and installing the latest version. Install Force only, the dependency libraries will be installed later on (*change this, can make dependences download*). The library manager is opened using Tools > Manage Libraries. 
 You can explore the example programs by clicking File > Examples > Force. 
 
 1. Install relevant Arduino boards to run the Adalogger MO and Feather m4
@@ -30,7 +30,7 @@ FORCE uses a custom printed circuit board (PCB) to minimize wiring and increase 
 Start by soldering on all seven headers. These include:
 * two short female headers for the Adalogger (one 12 pin, one 16 pin)
 * one short female headers for each Load Cell Amplifier (5 pin) 
-* one male header for the solenoid power (two pin)
+* one male header for the solenoid power (two pin````)
 * a six pin (3 x2) header for the beeper
 * one female aux header (?) (3 pin)  
 * An optional switch can be added at sw1
