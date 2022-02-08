@@ -1,3 +1,4 @@
+#Boards
 * Custom force PCB 
 * Sparkfun HX711 Load Cell Amplifier x2
 https://www.sparkfun.com/products/13879
@@ -27,7 +28,7 @@ https://www.adafruit.com/product/380
 * HX711 mount screws, M3*12
 * front magnet
 
-## Solenoid 
+# Solenoid 
 * solenoid valve (LHDB0342115H LEE HDI SOV, PI-2P-3.3V-SI)
 https://www.theleeco.com/whats-new/ultra-miniature-2-port-hdi-solenoid-valve1/
 * solenoid manifold it sits in (LFMX0524000A MANIFOLD-1X HDI-PI-2 PORT). 
