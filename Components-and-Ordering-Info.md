@@ -1,3 +1,4 @@
+* Custom force PCB 
 * Sparkfun HX711 Load Cell Amplifier x2
 https://www.sparkfun.com/products/13879
 * Load Cells x2 (what size?) 
@@ -7,26 +8,35 @@ https://www.adafruit.com/product/3321
 https://www.adafruit.com/product/3857
 * Adalogger M0
 https://www.adafruit.com/product/2796
-* short female headers https://www.adafruit.com/product/3008
-* short male headers? https://www.adafruit.com/product/3002
+* short female headers (pack of 5) https://www.adafruit.com/product/3008
+* short male headers https://www.adafruit.com/product/3002
 * stacking female headers x2 https://www.adafruit.com/product/2830
-* wires 
+* male -male wire x2 
 * microSD Card https://www.amazon.com/Micro-Center-Class-Memory-Adapter/dp/B07K81Z6DF/ref=sr_1_6?gclid=CjwKCAiAo4OQBhBBEiwA5KWu_39R_lORCyKPIP3MZq43QqjNEVaILxuu3cZSy_Ndotsc6T5lqW9cPRoCJ5wQAvD_BwE&hvadid=557502341440&hvdev=c&hvlocphy=9022885&hvnetw=g&hvqmt=b&hvrand=4609275298402497740&hvtargid=kwd-295528487740&hydadcr=920_1014953046&keywords=sd%2Bmicrosd%2Bcard&qid=1644252211&sr=8-6&th=1
-
-* solenoid valve (LHDB0342115H LEE HDI SOV, PI-2P-3.3V-SI)
-https://www.theleeco.com/whats-new/ultra-miniature-2-port-hdi-solenoid-valve1/
-* solenoid manifold it sits in (LFMX0524000A MANIFOLD-1X HDI-PI-2 PORT). 
-https://www.theleeco.com/products/electro-fluidic-systems/solenoid-valves/control-valves/standard-2-port-plug-in-style-manifolds
-* syringe 
-* syringe tip 
+* BNC Female Header (optional x4)
+* beeper  
+* beeper header
+* switch 
 
 * Lithium Ion Battery Pack - 3.7V 6600mAh
 https://www.adafruit.com/product/353
 * CR1220 12mm Diameter - 3V Lithium Coin Cell Battery - CR1220
 https://www.adafruit.com/product/380
 
-* small mounting screw 
-* HX711 screws
+* PCB mount scew, M2*12 
+* HX711 mount screws, M3*12
 * front magnet
+
+## Solenoid 
+* solenoid valve (LHDB0342115H LEE HDI SOV, PI-2P-3.3V-SI)
+https://www.theleeco.com/whats-new/ultra-miniature-2-port-hdi-solenoid-valve1/
+* solenoid manifold it sits in (LFMX0524000A MANIFOLD-1X HDI-PI-2 PORT). 
+https://www.theleeco.com/products/electro-fluidic-systems/solenoid-valves/control-valves/standard-2-port-plug-in-style-manifolds
+* syringe 
+* syringe tip 
+* metal tubing 
+* plastic tubing 
+
+
 
   
