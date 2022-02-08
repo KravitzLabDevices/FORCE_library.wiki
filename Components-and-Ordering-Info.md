@@ -1,4 +1,4 @@
-#Boards
+### Boards
 * Custom force PCB 
 * Sparkfun HX711 Load Cell Amplifier x2
 https://www.sparkfun.com/products/13879
