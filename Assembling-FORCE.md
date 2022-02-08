@@ -50,8 +50,8 @@ Each wire of the load cell should be soldered into the appropriate connection in
 5. Assemble the sipper apparatus. 
 The sipper apparatus consists of a solenoid, two sections of tubbing, a small metal pipe, a syringe, and a syringe connector. 
 First, cut a 4'' section of the thin metal pipe, from which the mouse will lick. Cut the rubber tubing into one 1' section to connect the sipper tube to the solenoid. Cut another 4'' section of the rubber tubing to connect the solenoid to the syringe. The solenoid consists of two parts, a thinner and taller cylinder with 2 male headers for wire connections (A) and short cylinder with a hole in the middle (B). The rubber section of cylinder A must be placed in the hole in cylinder B. Take care to align the small hole in A with the holes in B. It is a tight fit, and can be aided by wetting the rubber section slightly and bracing against a desk. A small click can be felt when the pieces are properly put together. Finally, Put the components together as shown below.  
-<img src="https://github.com/KravitzLabDevices/FORCE_library/blob/main/wiki_images/syringeParts.jpeg" width="300">
-<img src="https://github.com/KravitzLabDevices/FORCE_library/blob/main/wiki_images/syringeConstructed.jpeg" width="300">
+<img src="https://github.com/KravitzLabDevices/FORCE_library/blob/main/wiki_images/syringeParts.jpeg" width="200">
+<img src="https://github.com/KravitzLabDevices/FORCE_library/blob/main/wiki_images/syringeConstructed.jpeg" width="200">
 
 6. Assemble the electronics. 
 Place all boards into their respective headers. 
