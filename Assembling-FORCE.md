@@ -36,11 +36,12 @@ Start by soldering on all seven headers. These include:
 * An optional switch can be added at sw1
 IMPORTANT! Solder all of these onto the BACK of the PCB, the side that says FORCE in white lettering and has no individual pin labels.
 Next, solder the desired number of BNC headers. 
-<img src="https://github.com/KravitzLabDevices/FORCE_library/blob/main/wiki_images/pcbHeaders.jpeg " width="100">
+<img src="https://github.com/KravitzLabDevices/FORCE_library/blob/main/wiki_images/pcbHeaders.jpeg " width="400">
 
 3. Solder headers onto Adafruit breakout boards
 Solder male headers onto 3 Adafruit breakout boards: each Load Cell Amplifer and the Seesaw feather screen. Solder male stacking headers unto the Feather m4 Express and the Adalogger. Put the coin cell battery into the Adalogger breakout at this point. In the final device, the break out boards will be stack: PCB -> Adalogger -> Feather m4 -> Seesaw screen. 
-*image*
+<img src="https://github.com/KravitzLabDevices/FORCE_library/blob/main/wiki_images/breakOutboardTOp.jpeg " width="400">
+<img src="https://github.com/KravitzLabDevices/FORCE_library/blob/main/wiki_images/breakOutBoardStack.jpeg" width="400">
 
 4. Solder the load cells to the Load Cell Amp breakout boards. 
 Each wire of the load cell should be soldered into the appropriate connection in the Load Cell Amp, indicated by color. This can be done by stripping a 1.4'' of wire and placing it through the whole, similar to a normal pin header. It is recommended to place a glob of hot glue on the board over the top of the soldered wires, once it is confirmed the connections are working. This helps prevent the fragile wires from breaking and falling out of the Load Cell Amp. 
