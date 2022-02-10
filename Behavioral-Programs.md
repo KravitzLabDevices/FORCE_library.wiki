@@ -1,5 +1,4 @@
-# Feeding Programs 
-## Writing a Custom Sipper Program
+## Anatomy of A Sipper Program
 
 ### Example 1: Force Progressive Ratio
 1. Include library and name Force object
