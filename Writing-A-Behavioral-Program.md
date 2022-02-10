@@ -19,4 +19,5 @@
 3. Call force.run() at least once per loop. 
 4. If the force lever is pressed hard enough for a sufficient length of time, the integer tracking the number of times the force was pressed is increased by one. Next, the code generates a random number between 1-3. If the number is 1 or 2, or about 66% of the time, a reward is dispensed and the force enters a timeout period. If the number is 3, or about 33% of the time, a tone is played. In addition, if the mouse licks the dispenser within 15 seconds a signal is played to pin 14 for 100 ms. 
 <img src="https://github.com/KravitzLabDevices/FORCE_library/blob/main/wiki_images/randomOutCode.png" width="500">
+
 5. Flash code and run! 
