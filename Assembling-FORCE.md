@@ -1,7 +1,7 @@
 ## Software Instructions 
 
 1. Download Arduino IDE 
-First, install the FORCE library from the Arduino IDE. This is done by searching for the FORCE library in the Arduino library manager and installing the latest version. Install Force only, the dependency libraries will be installed later on (*change this, can make dependences download*). The library manager is opened using Tools > Manage Libraries. 
+First, install the FORCE library from the Arduino IDE. This is done by searching for the FORCE library in the Arduino library manager and installing the latest version. If prompted, all Arduino to install all dependency libraries. Install Force only, the dependency libraries will be installed later on (*change this, can make dependences download*). The library manager is opened using Tools > Manage Libraries. 
 You can explore the example programs by clicking File > Examples > Force. 
 
 1. Install relevant Arduino boards to run the Adalogger MO and Feather m4
@@ -11,7 +11,7 @@ And then search and install AdaFruit SAMD Boards.
 Then select Tools > Board > AdaFruit Feather M4 Express. 
 If the appropriate board is not selected there will be errors when compiling, most likely about the analog resolution. 
 
-1. Install relevant libraries
+1. Install Dependency libraries
 Required Libraries 
  * - HX711 Arduino Library (v0.7.4) by Bogdan Necula, Andreas Motl
  * - SdFat - Adafruit Fork (v1.2.3) by Bill Greiman
