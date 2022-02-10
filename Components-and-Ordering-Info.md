@@ -24,11 +24,11 @@ https://www.theleeco.com/products/electro-fluidic-systems/solenoid-valves/contro
 * short female headers (pack of 5) https://www.adafruit.com/product/3008
 * short male headers https://www.adafruit.com/product/3002
 * stacking female headers x2 https://www.adafruit.com/product/2830
-* male-male wire x2 
+* male-male wire x2 https://www.amazon.com/Elegoo-EL-CP-004-Multicolored-Breadboard-arduino/dp/B01EV70C78/ref=sr_1_3?crid=238K3OX7YVHBW&keywords=male+male+wire&qid=1644517893&sprefix=male+male+wires%2Caps%2C73&sr=8-3
 * microSD Card https://www.amazon.com/Micro-Center-Class-Memory-Adapter/dp/B07K81Z6DF/ref=sr_1_6?gclid=CjwKCAiAo4OQBhBBEiwA5KWu_39R_lORCyKPIP3MZq43QqjNEVaILxuu3cZSy_Ndotsc6T5lqW9cPRoCJ5wQAvD_BwE&hvadid=557502341440&hvdev=c&hvlocphy=9022885&hvnetw=g&hvqmt=b&hvrand=4609275298402497740&hvtargid=kwd-295528487740&hydadcr=920_1014953046&keywords=sd%2Bmicrosd%2Bcard&qid=1644252211&sr=8-6&th=1
 * BNC Female Header (optional x4)
-* beeper  
-* beeper header
+* LCA715
+* LCA715 header
 * switch 
 
 ### Hardware
