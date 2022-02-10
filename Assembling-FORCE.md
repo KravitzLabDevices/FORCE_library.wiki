@@ -9,8 +9,8 @@ You will also need to add the board being used, the AdaFruit Feather M4 Express.
 Tools > Board: > Board Manager > 
 And then search and install AdaFruit SAMD Boards.  
 Then select Tools > Board > AdaFruit Feather M4 Express. 
-If the appropriate board is not selected there will be errors when compiling, most likely about the analog resolution. 
-![](https://github.com/KravitzLabDevices/FORCE_library/blob/main/wiki_images/boardLibrary.png)
+If the appropriate board is not selected there will be errors when compiling, most likely concerning the analog resolution. 
+
 1. Install Dependency libraries
 If the dependency libraries were not automatically installed, you will need to search each individually using the library manager. 
 Required Libraries 
