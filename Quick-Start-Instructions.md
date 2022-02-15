@@ -23,4 +23,4 @@ FRCNNN-MMDDYY-SS.csv
 ### Using the programmable outputs
 The Force has the capabilities to interface with 4 programmable BNC output jacks. These can be used for synchronizing FORCE with optogenetics, electrophysiology, or fiber photometry systems. There is functionality for sending output signals from 4 bnc connectors. The output can easily be reprogrammed to send different patterns of pulses based on specific behavioral events. 
 It should be noted that the BNC connections are particularly finicky. To test them, you can program a simple signal loop and connect the BNC to an oscilloscope. IE: 
-
+<img src="https://github.com/KravitzLabDevices/FORCE_library/blob/main/wiki_images/BNCloop.png" width="500">
