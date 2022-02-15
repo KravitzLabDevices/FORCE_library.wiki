@@ -1,5 +1,6 @@
 ### Hardware overview
-diagram + labeling 
+labeled diagram
+Liquid dispenser port, solenoid, real time clock module, screen for user feedback, rechargeable battery, load cell force sensors 1 and 2, bnc programmable outputs 1-4, micro sd card, micro processor, magnetic mount, removable cover, touch sensor ? 
 
 ### Initial Setup
 Setting the time and date 
