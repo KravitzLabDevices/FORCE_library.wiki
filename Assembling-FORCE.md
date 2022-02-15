@@ -49,7 +49,7 @@ Solder male headers onto 3 Adafruit breakout boards: each Load Cell Amplifer and
 
 4. Solder the load cells to the Load Cell Amp breakout boards. 
 Each wire of the load cell should be soldered into the appropriate connection in the Load Cell Amp, indicated by color. This can be done by stripping a 1.4'' of wire and placing it through the whole, similar to a normal pin header. 
-*image* 
+<img src="https://github.com/KravitzLabDevices/FORCE_library/blob/main/wiki_images/loadcell.jpeg" width="200"> 
 
 5. Assemble the sipper apparatus. 
 The sipper apparatus consists of a solenoid, two sections of tubbing, a small metal sipper pipe, a syringe, and a syringe connector. 
@@ -58,7 +58,7 @@ First, cut a 5 cm section of the thin metal pipe, from which the mouse will lick
 <img src="https://github.com/KravitzLabDevices/FORCE_library/blob/main/wiki_images/syringeConstructed.jpeg" width="200">
 
 6. Assemble the electronics. 
-Place all boards into their respective headers. 
+Place all boards into their respective headers. Take care that the LCA715 is placed correctly, with the half moon on the chip lined up with the half moon on the board. 
 
 7. Download FORCE sketch and flash FFED3
 Before assembling the device into the 3D housing, you should confirm that it works. Extract the latest FORCE Arduino Sketch (in the files area) and the sketch "??" to where ever you like to keep Arduino sketches (for me it's: /Documents/Arduino).
@@ -66,6 +66,8 @@ Before assembling the device into the 3D housing, you should confirm that it wor
 Open the FED3_SetClock_063019.ino sketch in the Arduino IDE and flash this code to the M0.  You should see a message on the screen that the RTC was set correctly. 
 
 Before assembling the device, make sure the components are working by flashing the device with FORCE_RandomOut. The home screen should appear, giving you the options to set several variables. You can explore these variables in the Code Documentation tab. The program begins by pressing the joystick button. When the program is running, you can see the load cell readings and confirm they are connected. In addition, the solenoid will make a small click when its engaged. 
+
+<img src="https://github.com/KravitzLabDevices/FORCE_library/blob/main/wiki_images/elecConnected.jpeg" width="200">
 
 8. Print 3d Parts
 The 3d part stl files are available in the files area. It will include one main piece and one device cover.
