@@ -66,7 +66,7 @@ Before assembling the device into the 3D housing, you should confirm that it wor
 Open the FED3_SetClock_063019.ino sketch in the Arduino IDE and flash this code to the M0.  You should see a message on the screen that the RTC was set correctly.
 
 8. Print 3d Parts
-The 3d part stl files are available in the files area. 
+The 3d part stl files are available in the files area. It will include one main piece and one device cover.
 
 9. Mount PCB Board 
 Screw the PCB board into the 3d housing using the appropriate M2 screws.
