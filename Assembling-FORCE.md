@@ -1,7 +1,7 @@
 ## Software Instructions 
 
 1. Download Arduino IDE 
-First, install the FORCE library from the Arduino IDE. This is done by searching for the FORCE library in the Arduino library manager and installing the latest version. If prompted, all Arduino to install all dependency libraries. The library manager is opened using Tools > Manage Libraries. 
+First, install the FORCE library from the Arduino IDE. This is done by searching for the FORCE library in the Arduino library manager and installing the latest version. If prompted, allow Arduino to install all dependency libraries. The library manager is opened using Tools > Manage Libraries. 
 You can explore the example programs by clicking File > Examples > Force. 
 <img src="https://github.com/KravitzLabDevices/FORCE_library/blob/main/wiki_images/forceLib.png" width="500">
 
@@ -15,7 +15,7 @@ If the appropriate board is not selected there will be errors when compiling, mo
 
 
 1. Install Dependency libraries
-If the dependency libraries were not automatically installed, you will need to search each individually using the library manager. 
+If the dependency libraries were not automatically installed, you will need to install them individually using the library manager. 
 Required Libraries 
  * - HX711 Arduino Library (v0.7.4) by Bogdan Necula, Andreas Motl
  * - SdFat - Adafruit Fork (v1.2.3) by Bill Greiman
@@ -34,7 +34,7 @@ FORCE uses a custom printed circuit board (PCB) to minimize wiring and increase 
 Start by soldering on all seven headers. These include:
 * two short female headers for the Adalogger (one 12 pin, one 16 pin)
 * one short female headers for each Load Cell Amplifier (5 pin) 
-* one male header for the solenoid power (two pin````)
+* one male header for the solenoid power (two pin)
 * a six pin (3 x2) header for the beeper
 * one female aux header (?) (3 pin)  
 * An optional switch can be added at sw1
@@ -48,12 +48,12 @@ Solder male headers onto 3 Adafruit breakout boards: each Load Cell Amplifer and
 <img src="https://github.com/KravitzLabDevices/FORCE_library/blob/main/wiki_images/breakOutBoardStack.jpeg" width="300">
 
 4. Solder the load cells to the Load Cell Amp breakout boards. 
-Each wire of the load cell should be soldered into the appropriate connection in the Load Cell Amp, indicated by color. This can be done by stripping a 1.4'' of wire and placing it through the whole, similar to a normal pin header. It is recommended to place a glob of hot glue on the board over the top of the soldered wires, once it is confirmed the connections are working. This helps prevent the fragile wires from breaking and falling out of the Load Cell Amp. 
+Each wire of the load cell should be soldered into the appropriate connection in the Load Cell Amp, indicated by color. This can be done by stripping a 1.4'' of wire and placing it through the whole, similar to a normal pin header. 
 *image* 
 
 5. Assemble the sipper apparatus. 
-The sipper apparatus consists of a solenoid, two sections of tubbing, a small metal pipe, a syringe, and a syringe connector. 
-First, cut a 4'' section of the thin metal pipe, from which the mouse will lick. Cut the rubber tubing into one 1' section to connect the sipper tube to the solenoid. Cut another 4'' section of the rubber tubing to connect the solenoid to the syringe. The solenoid consists of two parts, a thinner and taller cylinder with 2 male headers for wire connections (A) and short cylinder with a hole in the middle (B). The rubber section of cylinder A must be placed in the hole in cylinder B. Take care to align the small hole in A with the holes in B. It is a tight fit, and can be aided by wetting the rubber section slightly and bracing against a desk. A small click can be felt when the pieces are properly put together. Finally, Put the components together as shown below.  
+The sipper apparatus consists of a solenoid, two sections of tubbing, a small metal sipper pipe, a syringe, and a syringe connector. 
+First, cut a 5 cm section of the thin metal pipe, from which the mouse will lick. Cut the rubber tubing into one 2 cm section to connect the sipper tube to the solenoid. Cut one 3 cm section of the rubber tubing to connect the solenoid to the syringe. The solenoid consists of two parts, a thinner and taller cylinder with 2 male headers for wire connections (A) and short cylinder with a hole in the middle (B). The rubber section of cylinder A must be placed in the hole in cylinder B. Take care to align the small hole in A with the holes in B. It is a tight fit, and can be aided by wetting the rubber section slightly and bracing against a desk. A small click can be felt when the pieces are properly put together. Finally, Put the components together as shown below.  
 <img src="https://github.com/KravitzLabDevices/FORCE_library/blob/main/wiki_images/syringeParts.jpeg" width="200">
 <img src="https://github.com/KravitzLabDevices/FORCE_library/blob/main/wiki_images/syringeConstructed.jpeg" width="200">
 
@@ -63,7 +63,9 @@ Place all boards into their respective headers.
 7. Download FORCE sketch and flash FFED3
 Before assembling the device into the 3D housing, you should confirm that it works. Extract the latest FORCE Arduino Sketch (in the files area) and the sketch "??" to where ever you like to keep Arduino sketches (for me it's: /Documents/Arduino).
 
-Open the FED3_SetClock_063019.ino sketch in the Arduino IDE and flash this code to the M0.  You should see a message on the screen that the RTC was set correctly.
+Open the FED3_SetClock_063019.ino sketch in the Arduino IDE and flash this code to the M0.  You should see a message on the screen that the RTC was set correctly. 
+
+Before assembling the device, make sure the components are working by flashing the device with FORCE_RandomOut. The home screen should appear, giving you the options to set several variables. You can explore these variables in the Code Documentation tab. The program begins by pressing the joystick button. When the program is running, you can see the load cell readings and confirm they are connected. In addition, the solenoid will make a small click when its engaged. 
 
 8. Print 3d Parts
 The 3d part stl files are available in the files area. It will include one main piece and one device cover.
@@ -79,4 +81,5 @@ The load cells should be screwed in place with the appropriate M3 crews. They sh
 
 11. Glue in the front magnet 
 
-12. Test device (bnc, solenoid). 
+12. Run your device. 
+You device should be ready to go!
