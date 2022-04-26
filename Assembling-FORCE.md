@@ -17,14 +17,18 @@ If the appropriate board is not selected there will be errors when compiling, mo
 1. Install Dependency libraries
 If the dependency libraries were not automatically installed, you will need to install them individually using the library manager. 
 Required Libraries 
- * - HX711 Arduino Library (v0.7.4) by Bogdan Necula, Andreas Motl
- * - SdFat - Adafruit Fork (v1.2.3) by Bill Greiman
+ * - Adafruit BusIO (v1.3.2) by Adafruit
+ * - Adafruit GFX Library (v1.9.0) by Adafruit
+ * - Adafruit NeoPixel (v1.2.4) by Adafruit
+ * - Adafruit seesaw Library (v1.3.1) by Adafruit
+ * - Adafruit SPIFlash (v3.5.0) by Adafruit
+ * - Adafruit ST7735 and ST7789 Library (v1.5.17) by Adafruit
+ * - Force (v1.3.4) by Lex Kravitz
+ * - HX711 Arduino Library (v0.3.2) by Rob Tillaart
  * - RTClib (v1.13.0) by Adafruit
- * - Adafruit ST7735 and ST7789 Library (v1.7.2) by Adafruit
- * - Adafruit seesaw Library (v1.4.2) by Adafruit
- * - Adafruit Neopixel (v1.8.0) by Adafruit
- * - Adafruit GFX Library (v1.10.7) by Adafruit
- * - Adafruit Adafruit_SPIFlash (v3.4.1) by Adafruit
+ * - RTCZero (v1.6.0) by Arduino
+ * - SdFat - Adafruit Fork (v1.2.3) by Bill Greiman
+ * - Time (v1.5) by Michael Margolis
 
 ## Assembly Instructions
 1. Order the PCB
