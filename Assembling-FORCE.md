@@ -1,35 +1,3 @@
-## Software Instructions 
-
-1. Download Arduino IDE 
-First, install the FORCE library from the Arduino IDE. This is done by searching for the FORCE library in the Arduino library manager and installing the latest version. If prompted, allow Arduino to install all dependency libraries. The library manager is opened using Tools > Manage Libraries. 
-You can explore the example programs by clicking File > Examples > Force. 
-<img src="https://github.com/KravitzLabDevices/FORCE_library/blob/main/wiki_images/forceLib.png" width="500">
-
-1. Install relevant Arduino boards to run the Adalogger MO and Feather m4
-You will also need to add the board being used, the AdaFruit Feather M4 Express. 
-Tools > Board: > Board Manager > 
-And then search and install AdaFruit SAMD Boards.  
-Then select Tools > Board > AdaFruit Feather M4 Express. 
-If the appropriate board is not selected there will be errors when compiling, most likely concerning the analog resolution. 
-<img src="https://github.com/KravitzLabDevices/FORCE_library/blob/main/wiki_images/boardlib.png" width="500">
-
-
-1. Install Dependency libraries
-If the dependency libraries were not automatically installed, you will need to install them individually using the library manager. 
-Required Libraries 
- * - Adafruit BusIO (v1.3.2) by Adafruit
- * - Adafruit GFX Library (v1.9.0) by Adafruit
- * - Adafruit NeoPixel (v1.2.4) by Adafruit
- * - Adafruit seesaw Library (v1.3.1) by Adafruit
- * - Adafruit SPIFlash (v3.5.0) by Adafruit
- * - Adafruit ST7735 and ST7789 Library (v1.5.17) by Adafruit
- * - Force (v1.3.4) by Lex Kravitz
- * - HX711 Arduino Library (v0.3.2) by Rob Tillaart
- * - RTClib (v1.13.0) by Adafruit
- * - RTCZero (v1.6.0) by Arduino
- * - SdFat - Adafruit Fork (v1.2.3) by Bill Greiman
- * - Time (v1.5) by Michael Margolis
-
 ## Assembly Instructions
 1. Order the PCB
 FORCE uses a custom printed circuit board (PCB) to minimize wiring and increase reliability of the electronics. The BRD file (what you use to order the PCB) is in the files area. 
