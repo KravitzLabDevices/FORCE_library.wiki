@@ -9,6 +9,7 @@ Adafruit SAMD Boards (tested with v1.7.10)
 (Go get a coffee, these will take ~10 minutes each to install)
 
 3. Install Force Library and accept dependency libraries 
+
 Click tools manage library and search for and install:
  * - Force (v1.4.1) by Lex Kravitz
  * - Adafruit GFX Library (v1.10.14) by Adafruit
