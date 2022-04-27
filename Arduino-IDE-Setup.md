@@ -10,7 +10,7 @@ Adafruit SAMD Boards (tested with v1.7.10)
 
 3. Install Dependency libraries
 Click tools manage library and search for and install:
- * - Force (v1.3.4) by Lex Kravitz
+ * - Force (v1.4.1) by Lex Kravitz
  * - Adafruit GFX Library (v1.10.14) by Adafruit
  * - Adafruit NeoPixel (v1.10.4) by Adafruit
  * - Adafruit seesaw Library (v1.6.1) by Adafruit
@@ -19,5 +19,4 @@ Click tools manage library and search for and install:
  * - HX711 Arduino Library (v0.7.5) by Bogdan Necula
  * - SdFat - Adafruit Fork (v1.5.11) by Bill Greiman
  * - Adafruit BusIO (v1.11.4) by Adafruit
- * - RTCZero (v1.6.0) by Arduino
  * - RTClib (v1.13.0) by Adafruit **** NOTE THE VERSION NUMBER, VERSIONS NEWER THAN 1.13.0 WILL NOT WORK WITH FORCE ****
