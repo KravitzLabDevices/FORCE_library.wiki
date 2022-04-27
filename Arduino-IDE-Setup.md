@@ -11,7 +11,7 @@ Adafruit SAMD Boards (tested with v1.7.10)
 3. Install Force Library - click tools, manage library, and search for and install:
  * - Force (v1.4.1) by Lex Kravitz
 
-4. Accept dependency libraries:
+5. Accept dependency libraries:
  * - Adafruit GFX Library (v1.10.14) by Adafruit
  * - Adafruit NeoPixel (v1.10.4) by Adafruit
  * - Adafruit seesaw Library (v1.6.1) by Adafruit
