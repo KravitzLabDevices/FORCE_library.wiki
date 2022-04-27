@@ -8,7 +8,7 @@ Arduino SAMD Boards (tested with v1.8.11)
 Adafruit SAMD Boards (tested with v1.7.10)
 (Go get a coffee, these will take ~10 minutes each to install)
 
-3. Install Dependency libraries
+3. Install Force Library and accept dependency libraries 
 Click tools manage library and search for and install:
  * - Force (v1.4.1) by Lex Kravitz
  * - Adafruit GFX Library (v1.10.14) by Adafruit
@@ -16,7 +16,10 @@ Click tools manage library and search for and install:
  * - Adafruit seesaw Library (v1.6.1) by Adafruit
  * - Adafruit SPIFlash (v3.9.1) by Adafruit
  * - Adafruit ST7735 and ST7789 Library (v1.9.3) by Adafruit
- * - HX711 Arduino Library (v0.7.5) by Bogdan Necula
  * - SdFat - Adafruit Fork (v1.5.11) by Bill Greiman
  * - Adafruit BusIO (v1.11.4) by Adafruit
+
+4. Install Dependency libraries
+Click tools manage library and search for and install:
+ * - HX711 Arduino Library (v0.7.5) by Bogdan Necula
  * - RTClib (v1.13.0) by Adafruit **** NOTE THE VERSION NUMBER, VERSIONS NEWER THAN 1.13.0 WILL NOT WORK WITH FORCE ****
